@@ -1,6 +1,6 @@
 # Themes
 
-Replace the System theme if you used the Quick Start guide with one below or just add it to MergedDictionaries if you did't.
+Replace the System theme if you used the [Quick Start](https://github.com/dvsku/dvsku.Wpf/wiki/Quick-Start) guide with one below or just add it to MergedDictionaries if you did't.
 
 ### System
 Standard styles and colors for controls. Same as default WPF controls.
