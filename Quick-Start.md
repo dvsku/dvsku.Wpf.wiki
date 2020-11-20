@@ -21,5 +21,5 @@ Add from NuGet or build and reference .dll
     </Application.Resources>
 </Application>
 ```
-_Note: For more information about themes visit themes._
+_Note: For more information about themes visit [themes](https://github.com/dvsku/dvsku.Wpf/wiki/Themes)._
 
