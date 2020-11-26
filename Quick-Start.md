@@ -1,5 +1,3 @@
-# Quick Start
-
 Follow these steps to use dvsku.Wpf in your application.
 
 ### Add package to project
