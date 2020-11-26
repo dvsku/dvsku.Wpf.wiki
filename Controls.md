@@ -1,5 +1,3 @@
-# Controls
-
 * LabeledTextBox
 * LabeledCheckBox
 * LabeledComboBox
