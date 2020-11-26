@@ -21,5 +21,9 @@ Add from NuGet or build and reference .dll
     </Application.Resources>
 </Application>
 ```
+### Add namespace
+```XML
+xmlns:dvsku="http://dvsku.com/winfx/xaml/controls"
+```
 _Note: For more information about themes visit [themes](https://github.com/dvsku/dvsku.Wpf/wiki/Themes)._
 
